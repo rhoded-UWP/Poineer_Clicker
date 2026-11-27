@@ -18,7 +18,7 @@ In this assignment, you will:
 ## 🏆 Points Breakdown
 
 ### ⭐ Core Requirements
-- **9 points**  
+- **15 points**  
   Create a fully functional version of your NOT Cookie Clicker game.
 
 ### 🔧 Bonus Features
@@ -27,10 +27,6 @@ In this assignment, you will:
 
 - **3 points**  
   Replace an existing asset or add a new one.
-
-### 🐞 Debugging Flex
-- **1 point**  
-  Show an example of a bug you encountered and how you fixed it.
 
 ---
 
